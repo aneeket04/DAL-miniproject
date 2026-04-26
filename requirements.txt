@@ -1,0 +1,11 @@
+opendatasets
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+statsmodels
+streamlit
+plotly
+legacy-cgi
